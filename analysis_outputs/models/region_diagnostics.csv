@@ -1,0 +1,30 @@
+Pair,Region,N,Colexified,Small_Region,No_Outcome_Variation
+HAND / ARM,Africa,116,49,False,False
+HAND / ARM,Eurasia,151,95,False,False
+HAND / ARM,North America,20,7,False,False
+HAND / ARM,Papunesia,8,8,True,True
+HAND / ARM,South America,81,9,False,False
+FINGER / TOE,Africa,141,14,False,False
+FINGER / TOE,Australia,4,1,True,False
+FINGER / TOE,Eurasia,109,33,False,False
+FINGER / TOE,North America,33,0,False,True
+FINGER / TOE,Papunesia,10,3,False,False
+FINGER / TOE,South America,59,4,False,False
+FOOT / LEG,Africa,154,56,False,False
+FOOT / LEG,Australia,29,11,False,False
+FOOT / LEG,Eurasia,165,99,False,False
+FOOT / LEG,North America,47,34,False,False
+FOOT / LEG,Papunesia,133,132,False,False
+FOOT / LEG,South America,110,36,False,False
+MOUTH / LIP,Africa,77,28,False,False
+MOUTH / LIP,Australia,4,1,True,False
+MOUTH / LIP,Eurasia,129,3,False,False
+MOUTH / LIP,North America,33,1,False,False
+MOUTH / LIP,Papunesia,13,0,False,True
+MOUTH / LIP,South America,82,5,False,False
+NECK / THROAT,Africa,102,11,False,False
+NECK / THROAT,Australia,33,7,False,False
+NECK / THROAT,Eurasia,145,11,False,False
+NECK / THROAT,North America,67,13,False,False
+NECK / THROAT,Papunesia,13,1,False,False
+NECK / THROAT,South America,96,15,False,False

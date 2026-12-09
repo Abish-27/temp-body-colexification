@@ -1,0 +1,51 @@
+# PROVISIONAL list of Muslim-majority countries (ISO 3166-1 alpha-2).
+# Compiled from general knowledge; borderline cases (Nigeria, Bosnia, Lebanon, Eritrea, Ethiopia) left out.
+# TODO before the final report: replace with Pew Research Center country-level religious composition data and cite it.
+iso2,country
+AF,Afghanistan
+AL,Albania
+DZ,Algeria
+AZ,Azerbaijan
+BH,Bahrain
+BD,Bangladesh
+BN,Brunei
+BF,Burkina Faso
+TD,Chad
+KM,Comoros
+DJ,Djibouti
+EG,Egypt
+GM,Gambia
+GN,Guinea
+ID,Indonesia
+IR,Iran
+IQ,Iraq
+JO,Jordan
+KZ,Kazakhstan
+XK,Kosovo
+KW,Kuwait
+KG,Kyrgyzstan
+LY,Libya
+MY,Malaysia
+MV,Maldives
+ML,Mali
+MR,Mauritania
+MA,Morocco
+NE,Niger
+OM,Oman
+PK,Pakistan
+PS,Palestine
+QA,Qatar
+SA,Saudi Arabia
+SN,Senegal
+SL,Sierra Leone
+SO,Somalia
+SD,Sudan
+SY,Syria
+TJ,Tajikistan
+TN,Tunisia
+TR,Turkey
+TM,Turkmenistan
+AE,United Arab Emirates
+UZ,Uzbekistan
+YE,Yemen
+EH,Western Sahara

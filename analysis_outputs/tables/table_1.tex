@@ -1,0 +1,22 @@
+% Requires booktabs and graphicx.
+\begin{table}[ht]
+\centering
+\caption{Family-clustered GEE logistic regression results}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+ & \multicolumn{5}{c}{Primary GEE} & \multicolumn{5}{c}{Region-adjusted GEE} \\
+ & N & Families & OR & 95\% CI & p & N & Families & OR & 95\% CI & p \\
+Pair &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+HAND / ARM * & 376 & 66 & 0.542 ! & [0.324, 0.906] & 0.020 & 376 & 66 & 0.476 ! & [0.216, 1.049] & 0.066 \\
+FINGER / TOE * & 356 & 91 & 0.452 ! & [0.335, 0.609] & $<0.001$ & 356 & 91 & 0.350 ! & [0.221, 0.554] & $<0.001$ \\
+FOOT / LEG & 638 & 79 & 0.835 ! & [0.472, 1.475] & 0.534 & 638 & 79 & 0.757 ! & [0.451, 1.270] & 0.291 \\
+MOUTH / LIP & 338 & 94 & --- & --- & --- & 338 & 94 & 0.807 ! & [0.253, 2.577] & 0.717 \\
+NECK / THROAT & 456 & 111 & 1.225 ! & [0.839, 1.791] & 0.294 & 456 & 111 & 1.348 ! & [0.753, 2.414] & 0.315 \\
+\bottomrule
+\end{tabular}
+}
+\par\smallskip
+{\footnotesize * denotes a hypothesis pair. GEE is generalized estimating equations. Binomial models use family clusters, exchangeable working correlation and robust standard errors. OR is the odds ratio per 10 degrees Celsius increase in annual mean temperature. CI is a 95\% confidence interval. P-values are two-sided and unadjusted. A dash marks an unavailable estimate. ! marks a fit with a diagnostic caution.\par}
+\end{table}
