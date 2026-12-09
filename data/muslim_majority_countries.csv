@@ -1,0 +1,55 @@
+# Muslim-majority countries (ISO 3166-1 alpha-2): more than 50% of the 2010 population is Muslim.
+# Source: Pew Research Center (2011), "Table: Muslim Population by Country",
+# https://www.pewresearch.org/religion/2011/01/27/table-muslim-population-by-country/
+# Notes: Pew's 2010 "Sudan" predates South Sudan, so only SD is listed (South Sudan is not Muslim-majority).
+# Kosovo has no official ISO code; reverse_geocoder (GeoNames) uses XK.
+iso2,country,pct_muslim_2010
+AF,Afghanistan,99.8
+AL,Albania,82.1
+DZ,Algeria,98.2
+AZ,Azerbaijan,98.4
+BH,Bahrain,81.2
+BD,Bangladesh,90.4
+BN,Brunei,51.9
+BF,Burkina Faso,58.9
+TD,Chad,55.7
+KM,Comoros,98.3
+DJ,Djibouti,97.0
+EG,Egypt,94.7
+GM,Gambia,95.3
+GN,Guinea,84.2
+ID,Indonesia,88.1
+IR,Iran,99.7
+IQ,Iraq,98.9
+JO,Jordan,98.8
+KZ,Kazakhstan,56.4
+XK,Kosovo,91.7
+KW,Kuwait,86.4
+KG,Kyrgyzstan,88.8
+LB,Lebanon,59.7
+LY,Libya,96.6
+MY,Malaysia,61.4
+MV,Maldives,98.4
+ML,Mali,92.4
+MR,Mauritania,99.2
+YT,Mayotte,98.8
+MA,Morocco,99.9
+NE,Niger,98.3
+OM,Oman,87.7
+PK,Pakistan,96.4
+PS,Palestinian territories,97.5
+QA,Qatar,77.5
+SA,Saudi Arabia,97.1
+SN,Senegal,95.9
+SL,Sierra Leone,71.5
+SO,Somalia,98.6
+SD,Sudan,71.4
+SY,Syria,92.8
+TJ,Tajikistan,99.0
+TN,Tunisia,99.8
+TR,Turkey,98.6
+TM,Turkmenistan,93.3
+AE,United Arab Emirates,76.0
+UZ,Uzbekistan,96.5
+EH,Western Sahara,99.6
+YE,Yemen,99.0
