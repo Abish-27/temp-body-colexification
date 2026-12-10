@@ -146,8 +146,12 @@ def language_level_gee(df: pd.DataFrame, outcome: str = "colexified") -> dict:
     ).fit()
     coef = m.params["t10"]
     rho = float(m.cov_struct.dep_params)
-    # Same rule as main.ipynb: a working correlation outside (-1, 1) is not reportable.
-    if not np.isfinite(coef) or abs(coef) > 10 or not -1 < rho < 1:
+    # Match the exchangeable correlation bounds used in main.ipynb.
+    largest_family = d["Family"].value_counts().max()
+    valid_rho = np.isfinite(rho) and (
+        largest_family == 1 or -1 / (largest_family - 1) < rho < 1
+    )
+    if not np.isfinite(coef) or abs(coef) > 10 or not valid_rho:
         return {"n_languages": len(d), "n_families": d.Family.nunique(),
                 "OR": np.nan, "ci_low": np.nan, "ci_high": np.nan, "p": np.nan}
     lo, hi = np.exp(m.conf_int().loc["t10"])
@@ -167,6 +171,8 @@ def holm_adjust(p_values: pd.Series) -> pd.Series:
     A pair whose model gave no stable estimate still counts as one of the
     planned tests (entered as p = 1) and is left blank in the output.
     """
+    if p_values.empty:
+        return p_values.copy()
     filled = p_values.fillna(1.0)
     out = pd.Series(multipletests(filled, method="holm")[1], index=p_values.index)
     out[p_values.isna()] = np.nan
