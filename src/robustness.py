@@ -1,4 +1,4 @@
-# Written by: Daniel Park
+# Written by: Daniel Park (fit check in language_level_gee adjusted by Abish Kulkarni)
 """Robustness checks for the temperature effect.
 
 - family_level_spearman: one data point per family, so large families cannot
